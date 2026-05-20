@@ -55,12 +55,6 @@ void startAlarm() {
 
                 addLog("ALARM RESET");
             }
-
-            // retrimite mesajele pentru GETLOG
-            else if (command == "GETLOG") {
-
-                addLog("GETLOG RECEIVED");
-            }
         }
     }
 }
@@ -102,11 +96,6 @@ void loop() {
             noTone(BUZZER_PIN);
 
             addLog("SYSTEM DISARMED");
-        }
-
-        else if (command == "GETLOG") {
-
-            addLog("GETLOG RECEIVED");
         }
 
         else if (command == "RESET") {
